@@ -221,6 +221,10 @@
       "version": "2026-11-05",
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
     },
+    "RS": {
+      "version": "2026-11-06",
+      "commit": "384e1d1d54eff857e51e6c9b04499f2ef983f6fc"
+    },
     "SE": {
       "version": "2026-11-05",
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
@@ -232,6 +236,10 @@
     "SI": {
       "version": "2026-11-05",
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
+    },
+    "SN": {
+      "version": "2026-11-06",
+      "commit": "384e1d1d54eff857e51e6c9b04499f2ef983f6fc"
     },
     "TH": {
       "version": "2026-10-05.2",
