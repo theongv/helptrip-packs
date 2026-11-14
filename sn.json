@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "countryCode": "SN",
+  "version": "2026-11-06",
+  "languageCode": "fr-SN",
+  "currency": {
+    "code": "XOF",
+    "name": "Franc CFA (BCEAO)",
+    "symbol": "F CFA",
+    "decimals": 0
+  },
+  "countryInfo": {
+    "nameWithPreposition": "au Sénégal",
+    "policeNumber": "17",
+    "fireNumber": "18",
+    "embassyName": "Ambassade de France au Sénégal",
+    "embassyAddress": "1, rue El Hadji Amadou Assane Ndoye, Dakar",
+    "embassyPhone": "+221 33 839 51 00",
+    "embassyEmergencyPhone": "+221 33 839 52 62",
+    "embassyNote": "Urgence avérée (arrestation, hospitalisation, décès), en dehors des heures d'ouverture.",
+    "isEuMember": false,
+    "ambulanceNumber": "1515",
+    "capital": "Dakar",
+    "utcOffset": "UTC+0 (pas d'heure d'été)",
+    "taxFreeInfo": "Aucun dispositif de détaxe pour touristes n'a été vérifié pour ce pays. Renseigne-toi auprès du magasin avant d'acheter.",
+    "customsInfo": "Retour en France depuis un pays hors UE, pour les voyageurs de 15 ans et plus : franchise de 430 € par avion ou bateau, 300 € par un autre moyen. Tabac : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
+    "tippingInfo": "Le pourboire est conseillé, sans être obligatoire : environ 10 % dans les restaurants haut de gamme et les taxis. Repères indicatifs, pas des règles.",
+    "tippingRate": "10 %"
+  },
+  "phrases": []
+}

@@ -1,0 +1,151 @@
+{
+  "format": 1,
+  "countryCode": "RS",
+  "version": "2026-11-06",
+  "languageCode": "sr-RS",
+  "currency": {
+    "code": "RSD",
+    "name": "Dinar serbe",
+    "symbol": "RSD",
+    "decimals": 0
+  },
+  "countryInfo": {
+    "nameWithPreposition": "en Serbie",
+    "policeNumber": "192",
+    "ambulanceNumber": "194",
+    "fireNumber": "193",
+    "embassyName": "Ambassade de France en Serbie",
+    "embassyAddress": "Ulica Pariska 11, 11000 Belgrade",
+    "embassyPhone": "+381 114300322",
+    "capital": "Belgrade",
+    "utcOffset": "UTC+1 (UTC+2 en été)",
+    "taxFreeInfo": "Remboursement de la TVA aux voyageurs sans résidence en Serbie, pour des achats d'au moins 6 000 RSD TVA comprise chez un même vendeur, emportés dans les bagages personnels avant la fin du troisième mois suivant le mois d'achat. Demande au vendeur le formulaire de remboursement (ZPPPDV, ou électronique) et fais-le certifier par la douane à la sortie.",
+    "isEuMember": false,
+    "customsInfo": "Retour en France depuis un pays hors UE, pour les voyageurs de 15 ans et plus : franchise de 430 € par avion ou bateau, 300 € par un autre moyen. Tabac : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
+    "tippingInfo": "Le pourboire n'est pas obligatoire, mais il est apprécié : environ 10 % au restaurant ou au café si le service a été satisfaisant. En taxi, on arrondit souvent le montant. Repères indicatifs, pas des règles.",
+    "tippingRate": "10 %"
+  },
+  "phrases": [
+    {
+      "category": "emergency",
+      "french": "Au secours !",
+      "translation": "Upomoć!"
+    },
+    {
+      "category": "emergency",
+      "french": "Appelez une ambulance, s'il vous plaît",
+      "translation": "Molim vas, pozovite hitnu pomoć!"
+    },
+    {
+      "category": "emergency",
+      "french": "J'ai besoin d'aide",
+      "translation": "Treba mi pomoć."
+    },
+    {
+      "category": "emergency",
+      "french": "Où est l'hôpital ?",
+      "translation": "Gde je bolnica?"
+    },
+    {
+      "category": "restaurant",
+      "french": "Où sont les toilettes ?",
+      "translation": "Gde je toalet?"
+    },
+    {
+      "category": "restaurant",
+      "french": "La carte, s'il vous plaît",
+      "translation": "Jelovnik, molim vas."
+    },
+    {
+      "category": "restaurant",
+      "french": "Je suis allergique aux arachides",
+      "translation": "Imam alergiju na kikiriki."
+    },
+    {
+      "category": "restaurant",
+      "french": "L'addition, s'il vous plaît",
+      "translation": "Račun, molim vas."
+    },
+    {
+      "category": "transport",
+      "french": "Où est la gare ?",
+      "translation": "Gde je železnička stanica?"
+    },
+    {
+      "category": "transport",
+      "french": "Un billet aller-retour, s'il vous plaît",
+      "translation": "Povratnu kartu, molim vas."
+    },
+    {
+      "category": "transport",
+      "french": "Ce train va-t-il au centre-ville ?",
+      "translation": "Da li ovaj voz ide do centra grada?"
+    },
+    {
+      "category": "transport",
+      "french": "À cette adresse, s'il vous plaît",
+      "translation": "Na ovu adresu, molim vas."
+    },
+    {
+      "category": "hotel",
+      "french": "J'ai une réservation",
+      "translation": "Imam rezervaciju."
+    },
+    {
+      "category": "hotel",
+      "french": "À quelle heure est le départ de la chambre ?",
+      "translation": "Do koliko sati treba da napustim sobu?"
+    },
+    {
+      "category": "hotel",
+      "french": "Pouvez-vous garder mes bagages ?",
+      "translation": "Da li mogu da vam ostavim prtljag?"
+    },
+    {
+      "category": "shopping",
+      "french": "Combien ça coûte ?",
+      "translation": "Koliko košta?"
+    },
+    {
+      "category": "shopping",
+      "french": "Puis-je payer par carte ?",
+      "translation": "Mogu li da platim karticom?"
+    },
+    {
+      "category": "shopping",
+      "french": "Je regarde seulement, merci",
+      "translation": "Samo gledam, hvala."
+    },
+    {
+      "category": "health",
+      "french": "J'ai mal ici",
+      "translation": "Boli me ovde."
+    },
+    {
+      "category": "health",
+      "french": "Où est la pharmacie ?",
+      "translation": "Gde je apoteka?"
+    },
+    {
+      "category": "health",
+      "french": "Je suis diabétique",
+      "translation": "Imam dijabetes."
+    },
+    {
+      "category": "police",
+      "french": "On m'a volé mon portefeuille",
+      "translation": "Ukrali su mi novčanik."
+    },
+    {
+      "category": "police",
+      "french": "J'ai perdu mon passeport",
+      "translation": "Izgubljen mi je pasoš."
+    },
+    {
+      "category": "police",
+      "french": "Où est le poste de police ?",
+      "translation": "Gde je policijska stanica?"
+    }
+  ],
+  "phrasesNativeReviewed": false
+}
