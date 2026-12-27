@@ -6,28 +6,28 @@
       "commit": "421d1d8b240c13f6e52bf09d44e93a7f1c942db2"
     },
     "AE": {
-      "version": "2026-11-02",
-      "commit": "226884089fe9b74666b04c0d0466992357d1ad08"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "AL": {
-      "version": "2026-11-06",
-      "commit": "359c51281f6c1d9d1d72cc0c0871b4dad3b6e70a"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "AR": {
-      "version": "2026-11-03",
-      "commit": "c423bbcfa95e2c9a248b308d328b2e374e0d27a1"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "AT": {
       "version": "2026-11-05",
       "commit": "315794fb44086c84929e30cd0322cd89e008bdc3"
     },
     "AU": {
-      "version": "2026-11-04",
-      "commit": "7392cf3e08b3c8e5271807ba44534958c7d6b65f"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "BB": {
-      "version": "2026-11-04",
-      "commit": "0487db3e39a62e7969f82f46f5c4ad184813a7bc"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "BE": {
       "version": "2026-11-06",
@@ -38,24 +38,24 @@
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
     },
     "BR": {
-      "version": "2026-11-05",
-      "commit": "315794fb44086c84929e30cd0322cd89e008bdc3"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "BS": {
-      "version": "2026-11-04",
-      "commit": "71f5b7bfdfe1b97804820786edda497c64c5d1d0"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "BW": {
-      "version": "2026-11-04",
-      "commit": "0487db3e39a62e7969f82f46f5c4ad184813a7bc"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "CA": {
-      "version": "2026-11-02",
-      "commit": "9c4f60ec45b45a37b3a7ce59e71cc921a7c91789"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "CH": {
-      "version": "2026-11-06",
-      "commit": "421d1d8b240c13f6e52bf09d44e93a7f1c942db2"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "CY": {
       "version": "2026-11-05",
@@ -74,12 +74,12 @@
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
     },
     "DO": {
-      "version": "2026-11-02",
-      "commit": "315794fb44086c84929e30cd0322cd89e008bdc3"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "EG": {
-      "version": "2026-10-20",
-      "commit": "f3a13de430dae568a3e96a6fe2d3fe06c1c4bbcb"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "ES": {
       "version": "2026-10-05.2",
@@ -90,12 +90,12 @@
       "commit": "421d1d8b240c13f6e52bf09d44e93a7f1c942db2"
     },
     "FJ": {
-      "version": "2026-11-04",
-      "commit": "71f5b7bfdfe1b97804820786edda497c64c5d1d0"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "GB": {
-      "version": "2026-10-20",
-      "commit": "f3a13de430dae568a3e96a6fe2d3fe06c1c4bbcb"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "GR": {
       "version": "2026-10-20",
@@ -110,52 +110,52 @@
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
     },
     "ID": {
-      "version": "2026-11-06",
-      "commit": "359c51281f6c1d9d1d72cc0c0871b4dad3b6e70a"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "IE": {
       "version": "2026-11-02",
       "commit": "9c4f60ec45b45a37b3a7ce59e71cc921a7c91789"
     },
     "IN": {
-      "version": "2026-11-04",
-      "commit": "06fd33174946d3639e97baabe1ea54d3dfb9d973"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "IS": {
-      "version": "2026-11-06",
-      "commit": "359c51281f6c1d9d1d72cc0c0871b4dad3b6e70a"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "IT": {
       "version": "2026-10-05.3",
       "commit": "5177ea8fa04794f72be1067bb2c094402fe8f30b"
     },
     "JM": {
-      "version": "2026-11-04",
-      "commit": "0487db3e39a62e7969f82f46f5c4ad184813a7bc"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "JP": {
-      "version": "2026-10-05.2",
-      "commit": "5177ea8fa04794f72be1067bb2c094402fe8f30b"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "KE": {
-      "version": "2026-11-04",
-      "commit": "5aac094c3d50d3ac8c796d741a13ad66baefbc27"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "KR": {
-      "version": "2026-11-06",
-      "commit": "359c51281f6c1d9d1d72cc0c0871b4dad3b6e70a"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "LK": {
-      "version": "2026-11-04",
-      "commit": "0487db3e39a62e7969f82f46f5c4ad184813a7bc"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "LU": {
       "version": "2026-11-06",
       "commit": "617bee024557069a9a801df8ceb02a13dd0fc75d"
     },
     "MA": {
-      "version": "2026-10-12",
-      "commit": "606eb8f64e5ee415eb00e1468b849f4d9afd1471"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "MC": {
       "version": "2026-11-06",
@@ -166,44 +166,44 @@
       "commit": "f87fa41718ea59db95210961dbba9ace03aa106e"
     },
     "MU": {
-      "version": "2026-11-06",
-      "commit": "617bee024557069a9a801df8ceb02a13dd0fc75d"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "MX": {
-      "version": "2026-11-03",
-      "commit": "c423bbcfa95e2c9a248b308d328b2e374e0d27a1"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "MY": {
-      "version": "2026-11-04",
-      "commit": "5aac094c3d50d3ac8c796d741a13ad66baefbc27"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "NA": {
-      "version": "2026-11-04",
-      "commit": "d36a112de60f89c965d97aa7f9909d06aa35b693"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "NL": {
       "version": "2026-11-05",
       "commit": "315794fb44086c84929e30cd0322cd89e008bdc3"
     },
     "NO": {
-      "version": "2026-11-06",
-      "commit": "421d1d8b240c13f6e52bf09d44e93a7f1c942db2"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "NZ": {
-      "version": "2026-11-04",
-      "commit": "7392cf3e08b3c8e5271807ba44534958c7d6b65f"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "OM": {
-      "version": "2026-11-04",
-      "commit": "b0a232cd8919e91f385f61dd1ab851df14072e03"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "PE": {
-      "version": "2026-11-02",
-      "commit": "c423bbcfa95e2c9a248b308d328b2e374e0d27a1"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "PH": {
-      "version": "2026-11-04",
-      "commit": "b0a232cd8919e91f385f61dd1ab851df14072e03"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "PL": {
       "version": "2026-11-05",
@@ -214,60 +214,60 @@
       "commit": "5177ea8fa04794f72be1067bb2c094402fe8f30b"
     },
     "QA": {
-      "version": "2026-11-04",
-      "commit": "06fd33174946d3639e97baabe1ea54d3dfb9d973"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "RO": {
       "version": "2026-11-05",
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
     },
     "RS": {
-      "version": "2026-11-06",
-      "commit": "384e1d1d54eff857e51e6c9b04499f2ef983f6fc"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "SE": {
       "version": "2026-11-05",
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
     },
     "SG": {
-      "version": "2026-11-04",
-      "commit": "7392cf3e08b3c8e5271807ba44534958c7d6b65f"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "SI": {
       "version": "2026-11-05",
       "commit": "474dfb2a3f35b2b185ced1fc81b68365fb174510"
     },
     "SN": {
-      "version": "2026-11-06",
-      "commit": "384e1d1d54eff857e51e6c9b04499f2ef983f6fc"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "TH": {
-      "version": "2026-10-05.2",
-      "commit": "5177ea8fa04794f72be1067bb2c094402fe8f30b"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "TN": {
-      "version": "2026-11-02",
-      "commit": "9c4f60ec45b45a37b3a7ce59e71cc921a7c91789"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "TR": {
-      "version": "2026-10-20",
-      "commit": "3ef9c40393f9e04bf7986f2f0a001837b0ce2c2e"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "TZ": {
-      "version": "2026-11-04",
-      "commit": "5aac094c3d50d3ac8c796d741a13ad66baefbc27"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "US": {
-      "version": "2026-10-20",
-      "commit": "f3a13de430dae568a3e96a6fe2d3fe06c1c4bbcb"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "VN": {
-      "version": "2026-11-06",
-      "commit": "359c51281f6c1d9d1d72cc0c0871b4dad3b6e70a"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     },
     "ZA": {
-      "version": "2026-11-03",
-      "commit": "c3c67e441819399078e365c43378baa5d17426b4"
+      "version": "2026-12-27",
+      "commit": "aa926aa2043b72517d6276fdb60ff62296e61c86"
     }
   }
 }
