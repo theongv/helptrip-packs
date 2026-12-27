@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "HR",
-  "version": "2026-10-20",
+  "version": "2026-12-27",
   "languageCode": "hr-HR",
   "currency": {
     "code": "EUR",
@@ -24,7 +24,13 @@
     "tippingInfo": "Pourboire non obligatoire, service généralement inclus dans les prix ; environ 10 % apprécié au restaurant.",
     "tippingRate": "10 %",
     "isEuMember": true,
-    "embassyNote": "Secours maritime : 195."
+    "embassyNote": "Secours maritime : 195.",
+    "atAGlance": {
+      "tipping": {
+        "title": "10 %",
+        "line": "Apprécié au restaurant, facultatif"
+      }
+    }
   },
   "phrases": [
     {

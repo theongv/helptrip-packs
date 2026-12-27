@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "SI",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "sl-SI",
   "currency": {
     "code": "EUR",
@@ -21,7 +21,13 @@
     "capital": "Ljubljana",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "Il est d'usage, sans être obligatoire, de laisser 5 à 15 % de la note. En payant par carte, le terminal propose souvent un pourcentage. Repères indicatifs, pas des règles.",
-    "tippingRate": "5-15 %"
+    "tippingRate": "5-15 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "5-15 %",
+        "line": "D'usage, sans obligation"
+      }
+    }
   },
   "phrases": [
     {

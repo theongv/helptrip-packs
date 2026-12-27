@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "CZ",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "cs-CZ",
   "currency": {
     "code": "CZK",
@@ -21,7 +21,13 @@
     "capital": "Prague",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "Le service est toujours compris. Au restaurant, les Tchèques arrondissent à la dizaine ou à la vingtaine de couronnes supérieure ; dans les établissements chics, comptez 5 à 10 %. Vérifie la note : 15 ou 20 % sont parfois ajoutés d'office. Repères indicatifs, pas des règles.",
-    "tippingRate": "5-10 % (établissements chics)"
+    "tippingRate": "5-10 % (établissements chics)",
+    "atAGlance": {
+      "tipping": {
+        "title": "5-10 %",
+        "line": "Haut de gamme. Ailleurs, arrondis"
+      }
+    }
   },
   "phrases": [
     {

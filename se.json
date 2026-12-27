@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "SE",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "sv-SE",
   "currency": {
     "code": "SEK",
@@ -20,7 +20,13 @@
     "isEuMember": true,
     "capital": "Stockholm",
     "utcOffset": "UTC+1 (UTC+2 en été)",
-    "tippingInfo": "Le pourboire est apprécié mais pas attendu. Au restaurant, on arrondit souvent l'addition (par exemple de 280 à 300 SEK) ; un pourboire de 10 % est un repère simple. Le service est parfois compris : c'est alors indiqué sur l'addition."
+    "tippingInfo": "Le pourboire est apprécié mais pas attendu. Au restaurant, on arrondit souvent l'addition (par exemple de 280 à 300 SEK) ; un pourboire de 10 % est un repère simple. Le service est parfois compris : c'est alors indiqué sur l'addition.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Pas attendu",
+        "line": "Arrondis souvent, 10 % comme repère"
+      }
+    }
   },
   "phrases": [
     {

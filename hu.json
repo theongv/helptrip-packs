@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "HU",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "hu-HU",
   "currency": {
     "code": "HUF",
@@ -21,7 +21,13 @@
     "capital": "Budapest",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "De plus en plus de restaurants, surtout à Budapest, ajoutent d'office le pourboire sur l'addition (souvent en petits caractères sur le menu) : 10 % est l'usage. S'il n'est pas inclus, il est attendu. Repères indicatifs, pas des règles.",
-    "tippingRate": "10 %"
+    "tippingRate": "10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "10 %",
+        "line": "Souvent déjà sur l'addition : vérifie"
+      }
+    }
   },
   "phrases": [
     {

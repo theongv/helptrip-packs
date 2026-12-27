@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "BG",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "bg-BG",
   "currency": {
     "code": "EUR",
@@ -20,7 +20,13 @@
     "isEuMember": true,
     "capital": "Sofia",
     "utcOffset": "UTC+2 (UTC+3 en été)",
-    "tippingInfo": "Le service est inclus dans la plupart des restaurants ; on peut laisser quelques pièces si l'on a passé un bon moment, sans obligation. En taxi, on arrondit le prix de la course."
+    "tippingInfo": "Le service est inclus dans la plupart des restaurants ; on peut laisser quelques pièces si l'on a passé un bon moment, sans obligation. En taxi, on arrondit le prix de la course.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Facultatif",
+        "line": "Quelques pièces, service souvent inclus"
+      }
+    }
   },
   "phrases": [
     {

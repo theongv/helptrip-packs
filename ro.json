@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "RO",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "ro-RO",
   "currency": {
     "code": "RON",
@@ -21,7 +21,13 @@
     "capital": "Bucarest",
     "utcOffset": "UTC+2 (UTC+3 en été)",
     "tippingInfo": "Au restaurant, on laisse environ 10 % de l'addition si le service a plu, dans l'étui de l'addition ou directement au serveur. En taxi, on arrondit pour remercier d'un service particulier. Repères indicatifs, pas des règles.",
-    "tippingRate": "10 %"
+    "tippingRate": "10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "10 %",
+        "line": "Au restaurant, si le service a plu"
+      }
+    }
   },
   "phrases": [
     {

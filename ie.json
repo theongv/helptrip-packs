@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "IE",
-  "version": "2026-11-02",
+  "version": "2026-12-27",
   "languageCode": "en-IE",
   "currency": {
     "code": "EUR",
@@ -21,7 +21,13 @@
     "capital": "Dublin",
     "utcOffset": "UTC+0 (UTC+1 en été)",
     "tippingInfo": "10 % pour un service correct, jusqu'à 15 % dans les établissements haut de gamme. Taxi : 10 % ou arrondir au montant supérieur. Pub : 1 € par tournée si l'on est servi à table. Hôtel : 1 € par bagage. Inutile si le service est médiocre. Certains établissements touristiques ajoutent déjà 10 à 12 % à l'addition.",
-    "tippingRate": "10 %"
+    "tippingRate": "10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "10 %",
+        "line": "Jusqu'à 15 % dans le haut de gamme"
+      }
+    }
   },
   "phrases": [
     {

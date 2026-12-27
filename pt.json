@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "PT",
-  "version": "2026-10-05",
+  "version": "2026-12-27",
   "languageCode": "pt-PT",
   "currency": {
     "code": "EUR",
@@ -20,7 +20,13 @@
     "embassyAddress": "Rua Santos-o-Velho 5, 1249-079 Lisbonne",
     "embassyPhone": "+351 21 393 9100",
     "tippingInfo": "Optionnel et informel. Restaurant : arrondir la note est bien vu. Taxi : arrondir à l'euro. Guide : environ 5 € par jour et par personne.",
-    "isEuMember": true
+    "isEuMember": true,
+    "atAGlance": {
+      "tipping": {
+        "title": "Arrondis",
+        "line": "Facultatif, guide : environ 5 € par jour"
+      }
+    }
   },
   "phrases": [
     {

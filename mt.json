@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "MT",
-  "version": "2026-11-04",
+  "version": "2026-12-27",
   "languageCode": "en-GB",
   "currency": {
     "code": "EUR",
@@ -21,7 +21,13 @@
     "capital": "La Valette",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "Pas obligatoire. 5 à 10 % pour un bon service si le service n'est pas déjà inclus ; arrondir est aussi accepté. Si l'addition indique \"service included\" ou \"service charge\", ne rien ajouter. Au comptoir (café, pastizzeria), rien n'est normalement attendu.",
-    "tippingRate": "5-10 %"
+    "tippingRate": "5-10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "5-10 %",
+        "line": "Si le service n'est pas déjà inclus"
+      }
+    }
   },
   "phrases": [
     {

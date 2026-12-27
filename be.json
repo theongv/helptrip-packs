@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "BE",
-  "version": "2026-11-06",
+  "version": "2026-12-27",
   "languageCode": "nl-BE",
   "currency": {
     "code": "EUR",
@@ -23,7 +23,13 @@
     "capital": "Bruxelles",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "Le service est toujours compris. Il est toutefois d'usage de laisser un pourboire au restaurant ou au bar, en général 5 à 10 %, sans obligation. Repère donné pour Bruxelles.",
-    "tippingRate": "5-10 %"
+    "tippingRate": "5-10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "5-10 %",
+        "line": "Service compris, geste libre"
+      }
+    }
   },
   "phrases": [
     {

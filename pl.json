@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "PL",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "pl-PL",
   "currency": {
     "code": "PLN",
@@ -23,7 +23,13 @@
     "capital": "Varsovie",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "En général, le pourboire n'est pas compris dans l'addition : 10 % est un montant convenable pour un service attentionné. Repère indicatif, pas une règle.",
-    "tippingRate": "10 %"
+    "tippingRate": "10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "10 %",
+        "line": "Rarement compris dans l'addition"
+      }
+    }
   },
   "phrases": [
     {

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "KR",
-  "version": "2026-12-27",
+  "version": "2026-12-27.1",
   "languageCode": "ko-KR",
   "currency": {
     "code": "KRW",
@@ -22,7 +22,70 @@
     "tippingInfo": "Le pourboire n'est ni obligatoire ni attendu au restaurant. Les demandes d'eau ou d'accompagnements supplémentaires ne sont pas facturées.",
     "isEuMember": false,
     "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
-    "taxFreeInfo": "Les touristes étrangers (séjour de 6 mois au plus) récupèrent la TVA sur les achats d'au moins 15 000 KRW dans les magasins participants : soit directement en magasin (remboursement immédiat, achat de moins de 1 000 000 KRW et 5 000 000 KRW au total), soit au départ, aux comptoirs ou bornes de l'aéroport après le contrôle douanier. Les achats doivent quitter le pays dans les 3 mois."
+    "taxFreeInfo": "Les touristes étrangers (séjour de 6 mois au plus) récupèrent la TVA sur les achats d'au moins 15 000 KRW dans les magasins participants : soit directement en magasin (remboursement immédiat, achat de moins de 1 000 000 KRW et 5 000 000 KRW au total), soit au départ, aux comptoirs ou bornes de l'aéroport après le contrôle douanier. Les achats doivent quitter le pays dans les 3 mois.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Pas attendu",
+        "line": "Rien à laisser au restaurant"
+      },
+      "taxFree": {
+        "status": "threshold",
+        "line": "En magasin ou à l'aéroport au départ",
+        "amount": "15 000 KRW"
+      },
+      "returnToFrance": {
+        "amounts": [
+          {
+            "value": "430 €",
+            "label": "d'achats en avion ou bateau"
+          },
+          {
+            "value": "300 €",
+            "label": "autre trajet"
+          }
+        ],
+        "quantities": [
+          {
+            "icon": "tobacco",
+            "value": "200",
+            "label": "cigarettes"
+          },
+          {
+            "icon": "wine",
+            "value": "4 L",
+            "label": "de vin"
+          },
+          {
+            "icon": "beer",
+            "value": "16 L",
+            "label": "de bière"
+          },
+          {
+            "icon": "spirits",
+            "value": "1 L",
+            "label": "alcool fort"
+          }
+        ],
+        "note": "Tabac et alcool : dès 17 ans. À vérifier avant ton départ.",
+        "details": [
+          {
+            "icon": "shopping",
+            "title": "Achats",
+            "text": "430 € en avion ou bateau, 300 € par un autre moyen, dès 15 ans. 150 € avant 15 ans."
+          },
+          {
+            "icon": "tobacco",
+            "title": "Tabac, un seul choix",
+            "text": "200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer."
+          },
+          {
+            "icon": "alcohol",
+            "title": "Alcool",
+            "text": "4 L de vin tranquille et 16 L de bière. Plus 1 L à plus de 22°, ou 2 L à 22° ou moins."
+          }
+        ]
+      }
+    }
   },
   "phrases": [
     {

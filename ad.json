@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "AD",
-  "version": "2026-11-06",
+  "version": "2026-12-27",
   "languageCode": "ca-ES",
   "currency": {
     "code": "EUR",
@@ -25,7 +25,69 @@
     "customsInfo": "Retour en France depuis l'Andorre (accord UE-Andorre) : franchise de 900 € par voyageur de 15 ans et plus (450 € pour les moins de 15 ans), plus 300 € de denrées alimentaires (150 € pour les moins de 15 ans). À partir de 17 ans : tabac 300 cigarettes ou 150 cigarillos ou 75 cigares ou 400 g de tabac à fumer ; alcool 5 L de vin tranquille, et 1,5 L de boissons de plus de 22° ou 3 L de 22° ou moins. Parfum 75 ml, eau de toilette 37,5 cl.",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "Le pourboire n'est pas obligatoire. Au restaurant, on arrondit ou on laisse 1 à 2 € par personne ; pour un très bon service, 5 à 10 %. Repères indicatifs, pas des règles.",
-    "tippingRate": "5-10 %"
+    "tippingRate": "5-10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "5-10 %",
+        "line": "Pour un très bon service, sinon arrondis"
+      },
+      "taxFree": {
+        "status": "unverified",
+        "line": "Demande au magasin avant d'acheter"
+      },
+      "returnToFrance": {
+        "amounts": [
+          {
+            "value": "900 €",
+            "label": "d'achats dès 15 ans"
+          },
+          {
+            "value": "300 €",
+            "label": "de nourriture"
+          }
+        ],
+        "quantities": [
+          {
+            "icon": "tobacco",
+            "value": "300",
+            "label": "cigarettes"
+          },
+          {
+            "icon": "wine",
+            "value": "5 L",
+            "label": "de vin"
+          },
+          {
+            "icon": "spirits",
+            "value": "1,5 L",
+            "label": "alcool fort"
+          }
+        ],
+        "note": "Tabac et alcool : dès 17 ans. À vérifier avant ton départ.",
+        "details": [
+          {
+            "icon": "shopping",
+            "title": "Achats",
+            "text": "900 € à partir de 15 ans, plus 300 € de denrées alimentaires. Avant 15 ans : 450 €, plus 150 € de denrées alimentaires."
+          },
+          {
+            "icon": "tobacco",
+            "title": "Tabac, un seul choix",
+            "text": "300 cigarettes ou 150 cigarillos ou 75 cigares ou 400 g de tabac à fumer."
+          },
+          {
+            "icon": "alcohol",
+            "title": "Alcool",
+            "text": "5 L de vin tranquille, plus 1,5 L à plus de 22° ou 3 L à 22° ou moins."
+          },
+          {
+            "icon": "perfume",
+            "title": "Parfum",
+            "text": "75 ml de parfum et 37,5 cl d'eau de toilette."
+          }
+        ]
+      }
+    }
   },
   "phrases": [
     {

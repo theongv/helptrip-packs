@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "AT",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "de-AT",
   "currency": {
     "code": "EUR",
@@ -20,7 +20,13 @@
     "isEuMember": true,
     "capital": "Vienne",
     "utcOffset": "UTC+1 (UTC+2 en été)",
-    "tippingInfo": "Le service est en principe compris, mais laisser un petit pourboire est une pratique courante. Repères indicatifs, pas des règles : vérifie sur place."
+    "tippingInfo": "Le service est en principe compris, mais laisser un petit pourboire est une pratique courante. Repères indicatifs, pas des règles : vérifie sur place.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Petit geste",
+        "line": "Le service est en principe compris"
+      }
+    }
   },
   "phrases": [
     {

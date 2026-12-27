@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "DE",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "de-DE",
   "currency": {
     "code": "EUR",
@@ -21,7 +21,13 @@
     "capital": "Berlin",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "Le service est compris, mais la plupart des Allemands laissent 5 à 10 % ou arrondissent à l'euro supérieur. Le pourboire se donne directement au serveur en payant (« stimmt so » : gardez la monnaie). Repères indicatifs, pas des règles : vérifie sur place.",
-    "tippingRate": "5-10 %"
+    "tippingRate": "5-10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "5-10 %",
+        "line": "Ou arrondis, à donner en payant"
+      }
+    }
   },
   "phrases": [
     {

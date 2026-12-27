@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "LU",
-  "version": "2026-11-06",
+  "version": "2026-12-27",
   "languageCode": "fr-LU",
   "currency": {
     "code": "EUR",
@@ -22,7 +22,13 @@
     "isEuMember": true,
     "capital": "Luxembourg",
     "utcOffset": "UTC+1 (UTC+2 en été)",
-    "tippingInfo": "Le service est généralement compris à l'hôtel et au restaurant ; laisser un pourboire reste libre. Les chauffeurs de taxi attendent environ 10 % de la course. Repères indicatifs, pas des règles."
+    "tippingInfo": "Le service est généralement compris à l'hôtel et au restaurant ; laisser un pourboire reste libre. Les chauffeurs de taxi attendent environ 10 % de la course. Repères indicatifs, pas des règles.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Facultatif",
+        "line": "Taxi : environ 10 % attendus"
+      }
+    }
   },
   "phrases": []
 }

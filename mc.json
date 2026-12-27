@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "MC",
-  "version": "2026-11-06",
+  "version": "2026-12-27",
   "languageCode": "fr-MC",
   "currency": {
     "code": "EUR",
@@ -24,7 +24,23 @@
     "taxFreeInfo": "La TVA française s'applique à Monaco. La détaxe y est réservée aux voyageurs qui résident hors de l'Union européenne : un voyageur qui réside en France n'y a pas droit.",
     "isEuMember": false,
     "customsInfo": "Monaco fait partie du territoire douanier de l'Union européenne (convention douanière avec la France) et la TVA française s'y applique : les franchises de retour d'un pays hors UE ne concernent pas Monaco.",
-    "tippingInfo": "Le service est généralement inclus. Le pourboire n'est pas obligatoire ; un arrondi ou quelques euros sont appréciés si le service a été satisfaisant. Repères indicatifs, pas des règles."
+    "tippingInfo": "Le service est généralement inclus. Le pourboire n'est pas obligatoire ; un arrondi ou quelques euros sont appréciés si le service a été satisfaisant. Repères indicatifs, pas des règles.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Facultatif",
+        "line": "Arrondis ou laisse quelques euros"
+      },
+      "taxFree": {
+        "status": "none",
+        "line": "Si tu résides en France"
+      },
+      "returnToFrance": {
+        "message": {
+          "title": "Comme en France",
+          "line": "Monaco suit les règles de douane de l'Union européenne."
+        }
+      }
+    }
   },
   "phrases": []
 }

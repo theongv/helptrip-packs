@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "NL",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "nl-NL",
   "currency": {
     "code": "EUR",
@@ -21,7 +21,13 @@
     "capital": "Amsterdam (gouvernement et Parlement à La Haye)",
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "tippingInfo": "Pas obligatoire : environ 10 % est tout à fait acceptable si tu es satisfait, sans règle fixe. En payant par carte, tu peux ajouter le pourboire au paiement. Repères indicatifs, pas des règles : vérifie sur place.",
-    "tippingRate": "10 %"
+    "tippingRate": "10 %",
+    "atAGlance": {
+      "tipping": {
+        "title": "10 %",
+        "line": "Facultatif, si tu es satisfait"
+      }
+    }
   },
   "phrases": [
     {

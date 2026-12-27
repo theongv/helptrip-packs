@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "CY",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "el-GR",
   "currency": {
     "code": "EUR",
@@ -20,7 +20,13 @@
     "isEuMember": true,
     "capital": "Nicosie",
     "utcOffset": "UTC+2 (UTC+3 en été)",
-    "tippingInfo": "Pas obligatoire, mais quelques pièces ou petites coupures sont toujours les bienvenues ; chauffeurs de taxi, porteurs et coiffeurs apprécient un pourboire, même modeste. Repères indicatifs, pas des règles : vérifie sur place."
+    "tippingInfo": "Pas obligatoire, mais quelques pièces ou petites coupures sont toujours les bienvenues ; chauffeurs de taxi, porteurs et coiffeurs apprécient un pourboire, même modeste. Repères indicatifs, pas des règles : vérifie sur place.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Facultatif",
+        "line": "Quelques pièces sont appréciées"
+      }
+    }
   },
   "phrases": [
     {

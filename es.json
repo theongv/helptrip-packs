@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "ES",
-  "version": "2026-10-05.2",
+  "version": "2026-12-27",
   "languageCode": "es-ES",
   "currency": {
     "code": "EUR",
@@ -22,7 +22,16 @@
     "embassyNote": "Joignable par téléphone du lundi au vendredi, de 9 h à 19 h (8 h-18 h aux Canaries).",
     "tippingRate": "5-10 %",
     "tippingInfo": "Recommandé mais non obligatoire, le service est souvent inclus. Taxi : arrondir. Guide à la journée : 10-15 € par personne.",
-    "isEuMember": true
+    "isEuMember": true,
+    "atAGlance": {
+      "tipping": {
+        "title": "5-10 %",
+        "line": "Facultatif, service souvent inclus"
+      },
+      "returnToFrance": {
+        "warning": "Sauf depuis les Canaries : TVA à payer au-delà de 430 € (avion, bateau)."
+      }
+    }
   },
   "phrases": [
     {

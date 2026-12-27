@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "IT",
-  "version": "2026-10-05.3",
+  "version": "2026-12-27",
   "languageCode": "it-IT",
   "currency": {
     "code": "EUR",
@@ -23,7 +23,13 @@
     "embassyPhone": "+39 06 68 60 11",
     "tippingRate": "5-15 %",
     "tippingInfo": "Non obligatoire, le service est souvent inclus (« servizio »). Apprécié si vous êtes satisfait. Taxi : arrondir à l'euro supérieur.",
-    "isEuMember": true
+    "isEuMember": true,
+    "atAGlance": {
+      "tipping": {
+        "title": "5-15 %",
+        "line": "Facultatif, service souvent inclus"
+      }
+    }
   },
   "phrases": [
     {

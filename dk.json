@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "DK",
-  "version": "2026-11-05",
+  "version": "2026-12-27",
   "languageCode": "da-DK",
   "currency": {
     "code": "DKK",
@@ -20,7 +20,13 @@
     "isEuMember": true,
     "capital": "Copenhague",
     "utcOffset": "UTC+1 (UTC+2 en été)",
-    "tippingInfo": "Le pourboire n'est pas une tradition : le service est normalement compris au restaurant, à l'hôtel et dans les taxis. Pour un service exceptionnel, 10 % suffisent. Repère donné pour Copenhague."
+    "tippingInfo": "Le pourboire n'est pas une tradition : le service est normalement compris au restaurant, à l'hôtel et dans les taxis. Pour un service exceptionnel, 10 % suffisent. Repère donné pour Copenhague.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Pas d'usage",
+        "line": "Service compris, 10 % si exceptionnel"
+      }
+    }
   },
   "phrases": [
     {

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "AU",
-  "version": "2026-12-27",
+  "version": "2026-12-27.1",
   "languageCode": "en-GB",
   "currency": {
     "code": "AUD",
@@ -22,7 +22,70 @@
     "utcOffset": "UTC+10 à Canberra (UTC+11 en été) ; selon l'État, de UTC+8 à UTC+10, avec +1 h en été dans le sud et le sud-est seulement",
     "tippingInfo": "Pas obligatoire : les salariés de la restauration perçoivent un salaire complet. Dans un restaurant haut de gamme, environ 10 % si le service t'a particulièrement plu. Repères indicatifs, pas des règles : vérifie sur place.",
     "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
-    "taxFreeInfo": "Remboursement de la GST (Tourist Refund Scheme) : achats d'au moins 300 AUD (GST incluse) chez un même vendeur, dans les 60 jours avant le départ ; demande au centre TRS de l'aéroport, au moins 30 minutes avant le départ, avec les factures originales, les articles, le passeport et la carte d'embarquement. Les services, dont l'hébergement, sont exclus. Règles relevées sur une page de 2022 : vérifie avant d'acheter."
+    "taxFreeInfo": "Remboursement de la GST (Tourist Refund Scheme) : achats d'au moins 300 AUD (GST incluse) chez un même vendeur, dans les 60 jours avant le départ ; demande au centre TRS de l'aéroport, au moins 30 minutes avant le départ, avec les factures originales, les articles, le passeport et la carte d'embarquement. Les services, dont l'hébergement, sont exclus. Règles relevées sur une page de 2022 : vérifie avant d'acheter.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Facultatif",
+        "line": "Environ 10 % dans le haut de gamme"
+      },
+      "taxFree": {
+        "status": "threshold",
+        "line": "À l'aéroport, 30 min avant le départ",
+        "amount": "300 AUD"
+      },
+      "returnToFrance": {
+        "amounts": [
+          {
+            "value": "430 €",
+            "label": "d'achats en avion ou bateau"
+          },
+          {
+            "value": "300 €",
+            "label": "autre trajet"
+          }
+        ],
+        "quantities": [
+          {
+            "icon": "tobacco",
+            "value": "200",
+            "label": "cigarettes"
+          },
+          {
+            "icon": "wine",
+            "value": "4 L",
+            "label": "de vin"
+          },
+          {
+            "icon": "beer",
+            "value": "16 L",
+            "label": "de bière"
+          },
+          {
+            "icon": "spirits",
+            "value": "1 L",
+            "label": "alcool fort"
+          }
+        ],
+        "note": "Tabac et alcool : dès 17 ans. À vérifier avant ton départ.",
+        "details": [
+          {
+            "icon": "shopping",
+            "title": "Achats",
+            "text": "430 € en avion ou bateau, 300 € par un autre moyen, dès 15 ans. 150 € avant 15 ans."
+          },
+          {
+            "icon": "tobacco",
+            "title": "Tabac, un seul choix",
+            "text": "200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer."
+          },
+          {
+            "icon": "alcohol",
+            "title": "Alcool",
+            "text": "4 L de vin tranquille et 16 L de bière. Plus 1 L à plus de 22°, ou 2 L à 22° ou moins."
+          }
+        ]
+      }
+    }
   },
   "phrases": [
     {

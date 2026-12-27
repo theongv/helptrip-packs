@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "AR",
-  "version": "2026-12-27",
+  "version": "2026-12-27.1",
   "languageCode": "es-AR",
   "currency": {
     "code": "ARS",
@@ -27,7 +27,69 @@
     "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
     "taxFreeInfo": "Remboursement de la TVA possible pour les touristes étrangers, uniquement sur des biens produits en Argentine et chez les commerçants adhérents (logo TAX FREE). Seuil d'environ 70 : la page officielle de l'ARCA parle d'un montant « supérieur à 70 » sans préciser la devise, la presse indique 70 dollars américains ou plus. Demande au magasin un « chèque de remboursement » et une facture de type B, puis valide-le à la sortie sur les bornes de l'aéroport, du port ou du poste-frontière habilité ; sinon présente-toi à la douane avec le chèque, la facture, ton passeport, ta carte d'embarquement et les achats. D'après la presse, le chèque est valable six mois. Le régime a changé en 2026 : vérifie le seuil et la procédure auprès de l'ARCA ou de Global Blue avant d'acheter.",
     "embassyEmergencyPhone": "+54 9 11 4470 3202",
-    "embassyNote": "Urgence avérée et grave (accident, disparition, décès, incarcération, agression), hors horaires ; appels et WhatsApp."
+    "embassyNote": "Urgence avérée et grave (accident, disparition, décès, incarcération, agression), hors horaires ; appels et WhatsApp.",
+    "atAGlance": {
+      "tipping": {
+        "title": "10 %",
+        "line": "D'usage au restaurant, bar et café"
+      },
+      "taxFree": {
+        "status": "possible",
+        "line": "Seuil à vérifier, règle changée en 2026"
+      },
+      "returnToFrance": {
+        "amounts": [
+          {
+            "value": "430 €",
+            "label": "d'achats en avion ou bateau"
+          },
+          {
+            "value": "300 €",
+            "label": "autre trajet"
+          }
+        ],
+        "quantities": [
+          {
+            "icon": "tobacco",
+            "value": "200",
+            "label": "cigarettes"
+          },
+          {
+            "icon": "wine",
+            "value": "4 L",
+            "label": "de vin"
+          },
+          {
+            "icon": "beer",
+            "value": "16 L",
+            "label": "de bière"
+          },
+          {
+            "icon": "spirits",
+            "value": "1 L",
+            "label": "alcool fort"
+          }
+        ],
+        "note": "Tabac et alcool : dès 17 ans. À vérifier avant ton départ.",
+        "details": [
+          {
+            "icon": "shopping",
+            "title": "Achats",
+            "text": "430 € en avion ou bateau, 300 € par un autre moyen, dès 15 ans. 150 € avant 15 ans."
+          },
+          {
+            "icon": "tobacco",
+            "title": "Tabac, un seul choix",
+            "text": "200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer."
+          },
+          {
+            "icon": "alcohol",
+            "title": "Alcool",
+            "text": "4 L de vin tranquille et 16 L de bière. Plus 1 L à plus de 22°, ou 2 L à 22° ou moins."
+          }
+        ]
+      }
+    }
   },
   "phrases": [
     {

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "GR",
-  "version": "2026-10-20",
+  "version": "2026-12-27",
   "languageCode": "el-GR",
   "currency": {
     "code": "EUR",
@@ -24,7 +24,13 @@
     "embassyNote": "Consulat général de France à Athènes : 6 rue Akadimias, 10671 Athènes (téléphone non publié). Consulat général de France à Thessalonique : 2A Leoforos Stratou, 54640 Thessalonique (téléphone non publié).",
     "tippingInfo": "Le pourboire n'est pas obligatoire ; il est courant d'arrondir l'addition ou de laisser environ 5 à 10 % au restaurant.",
     "tippingRate": "5-10 %",
-    "isEuMember": true
+    "isEuMember": true,
+    "atAGlance": {
+      "tipping": {
+        "title": "5-10 %",
+        "line": "Ou arrondis, sans obligation"
+      }
+    }
   },
   "phrases": [
     {

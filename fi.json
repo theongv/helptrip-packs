@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "FI",
-  "version": "2026-11-06",
+  "version": "2026-12-27",
   "languageCode": "fi-FI",
   "currency": {
     "code": "EUR",
@@ -22,7 +22,13 @@
     "isEuMember": true,
     "capital": "Helsinki",
     "utcOffset": "UTC+2 (UTC+3 en été)",
-    "tippingInfo": "Le pourboire n'est pas attendu : le service est toujours compris dans l'addition. Pour un service vraiment apprécié, on arrondit la note ou on laisse quelques euros."
+    "tippingInfo": "Le pourboire n'est pas attendu : le service est toujours compris dans l'addition. Pour un service vraiment apprécié, on arrondit la note ou on laisse quelques euros.",
+    "atAGlance": {
+      "tipping": {
+        "title": "Pas attendu",
+        "line": "Service toujours compris"
+      }
+    }
   },
   "phrases": [
     {
