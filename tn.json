@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "TN",
-  "version": "2026-11-02",
+  "version": "2026-12-27",
   "languageCode": "ar",
   "currency": {
     "code": "TND",
@@ -21,7 +21,7 @@
     "utcOffset": "UTC+1",
     "tippingInfo": "Le pourboire n'est pas obligatoire, mais on laisse généralement un peu de monnaie sur la table au café ou au restaurant. Aucun montant de référence n'a été trouvé.",
     "taxFreeInfo": "Aucun dispositif de détaxe pour touristes n'a été vérifié pour ce pays. Renseigne-toi auprès du magasin avant d'acheter.",
-    "customsInfo": "Retour en France depuis un pays hors UE, pour les voyageurs de 15 ans et plus : franchise de 430 € par avion ou bateau, 300 € par un autre moyen. Tabac : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
     "isEuMember": false
   },
   "phrases": [

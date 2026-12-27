@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "TH",
-  "version": "2026-10-05.2",
+  "version": "2026-12-27",
   "languageCode": "th-TH",
   "currency": {
     "code": "THB",
@@ -25,8 +25,8 @@
     "tippingRate": "5-10 %",
     "tippingInfo": "Non obligatoire, apprécié. Restaurant : si le service n'est pas déjà ajouté (souvent 10 %). Taxi : arrondir à la dizaine de bahts. Tuk-tuk : rien, le prix est négocié. Massage d'1 h : 50-100 ฿.",
     "isEuMember": false,
-    "taxFreeInfo": "Dès 20 000 ฿ d'achat par magasin (seuil en vigueur depuis le 1er décembre 2023)",
-    "customsInfo": "Franchise 430 € (avion) · 200 cigarettes · 1 L d'alcool fort + 4 L de vin"
+    "taxFreeInfo": "Remboursement de la TVA aux touristes : achats d'au moins 2 000 ฿ TVA comprise, chez un même commerçant le même jour, à sortir du pays dans les 60 jours. Demande le formulaire P.P.10 au magasin. Présente tes achats et le formulaire à la douane de l'aéroport avant l'enregistrement des bagages, puis va au guichet VAT Refund après le contrôle des passeports. En dessous de 20 000 ฿, le passage en douane ne serait plus exigé (source : presse). Vérifie auprès du magasin avant d'acheter.",
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins."
   },
   "phrases": [
     {

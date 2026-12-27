@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "MA",
-  "version": "2026-10-12",
+  "version": "2026-12-27",
   "languageCode": "ar",
   "currency": {
     "code": "MAD",
@@ -24,7 +24,7 @@
     "tippingInfo": "Il est d'usage de laisser 5 à 10 % au restaurant, jusqu'à 15 % dans le haut de gamme. Certaines additions incluent déjà un service d'environ 10 %.",
     "tippingRate": "5-10 %",
     "isEuMember": false,
-    "customsInfo": "Au retour en France : franchise de 430 € par avion/bateau, 300 € par voie terrestre (voyageurs de 15 ans et plus). Alcool : 4L de vin + 16L de bière + 1L d'alcool fort (ou 2L à 22° ou moins). Tabac : 200 cigarettes ou équivalent proportionnel.",
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
     "embassyNote": "SAMU par ville : Rabat 05 37 73 73 73 · Marrakech 05 24 42 24 46 · Agadir +212 5 28 82 88 88",
     "taxFreeInfo": "Détaxe possible pour un achat total d'au moins 2 000 MAD TTC, le même jour, chez un commerçant agréé (hors alimentaire, tabac, médicaments, pierres précieuses non montées, véhicules). Le bordereau de vente à l'exportation doit être visé par la douane à l'aéroport avant le départ ; remboursement ensuite via un opérateur agréé (Global Blue Maroc, Morocco Tourist Refund SA)."
   },

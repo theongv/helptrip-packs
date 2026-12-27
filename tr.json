@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "TR",
-  "version": "2026-10-20",
+  "version": "2026-12-27",
   "languageCode": "tr-TR",
   "currency": {
     "code": "TRY",
@@ -26,7 +26,7 @@
     "tippingRate": "10 %",
     "isEuMember": false,
     "taxFreeInfo": "Détaxe possible pour un achat d'au moins 1 000 TRY HT dans un commerce affichant « Tax Free », sur présentation du passeport et d'un bordereau à faire valider par la douane avant de quitter le pays (avant l'enregistrement des bagages si les achats sont en soute, après le contrôle des passeports sinon). Remboursement ensuite via un opérateur agréé (ex. Global Exchange), rarement au taux plein.",
-    "customsInfo": "Au retour en France : franchise de 430 € par avion/bateau, 300 € par voie terrestre (voyageurs de 15 ans et plus). Alcool : 4L de vin + 16L de bière + 1L d'alcool fort (ou 2L à 22° ou moins). Tabac : 200 cigarettes ou équivalent proportionnel."
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins."
   },
   "phrases": [
     {

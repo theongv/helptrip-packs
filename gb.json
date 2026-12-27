@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "GB",
-  "version": "2026-10-20",
+  "version": "2026-12-27",
   "languageCode": "en-GB",
   "currency": {
     "code": "GBP",
@@ -25,7 +25,7 @@
     "tippingRate": "10 %",
     "isEuMember": false,
     "taxFreeInfo": "Détaxe supprimée pour les touristes depuis le 1er janvier 2021 (sortie de l'UE). Exceptions limitées : envoi direct à l'étranger par certains commerces (bijouterie, horlogerie de luxe) ou achats hors taxes à l'aéroport avant un vol international.",
-    "customsInfo": "Au retour en France : franchise de 430 € par avion/bateau, 300 € par voie terrestre (voyageurs de 15 ans et plus). Alcool : 4L de vin + 16L de bière + 1L d'alcool fort (ou 2L à 22° ou moins). Tabac : 200 cigarettes ou équivalent proportionnel.",
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
     "embassyNote": "Police, urgence non vitale : 101."
   },
   "phrases": [

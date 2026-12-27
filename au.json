@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "AU",
-  "version": "2026-11-04",
+  "version": "2026-12-27",
   "languageCode": "en-GB",
   "currency": {
     "code": "AUD",
@@ -21,7 +21,7 @@
     "capital": "Canberra",
     "utcOffset": "UTC+10 à Canberra (UTC+11 en été) ; selon l'État, de UTC+8 à UTC+10, avec +1 h en été dans le sud et le sud-est seulement",
     "tippingInfo": "Pas obligatoire : les salariés de la restauration perçoivent un salaire complet. Dans un restaurant haut de gamme, environ 10 % si le service t'a particulièrement plu. Repères indicatifs, pas des règles : vérifie sur place.",
-    "customsInfo": "Retour en France depuis un pays hors UE, pour les voyageurs de 15 ans et plus : franchise de 430 € par avion ou bateau, 300 € par un autre moyen. Tabac : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
     "taxFreeInfo": "Remboursement de la GST (Tourist Refund Scheme) : achats d'au moins 300 AUD (GST incluse) chez un même vendeur, dans les 60 jours avant le départ ; demande au centre TRS de l'aéroport, au moins 30 minutes avant le départ, avec les factures originales, les articles, le passeport et la carte d'embarquement. Les services, dont l'hébergement, sont exclus. Règles relevées sur une page de 2022 : vérifie avant d'acheter."
   },
   "phrases": [

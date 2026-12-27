@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "RS",
-  "version": "2026-11-06",
+  "version": "2026-12-27",
   "languageCode": "sr-RS",
   "currency": {
     "code": "RSD",
@@ -21,7 +21,7 @@
     "utcOffset": "UTC+1 (UTC+2 en été)",
     "taxFreeInfo": "Remboursement de la TVA aux voyageurs sans résidence en Serbie, pour des achats d'au moins 6 000 RSD TVA comprise chez un même vendeur, emportés dans les bagages personnels avant la fin du troisième mois suivant le mois d'achat. Demande au vendeur le formulaire de remboursement (ZPPPDV, ou électronique) et fais-le certifier par la douane à la sortie.",
     "isEuMember": false,
-    "customsInfo": "Retour en France depuis un pays hors UE, pour les voyageurs de 15 ans et plus : franchise de 430 € par avion ou bateau, 300 € par un autre moyen. Tabac : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
     "tippingInfo": "Le pourboire n'est pas obligatoire, mais il est apprécié : environ 10 % au restaurant ou au café si le service a été satisfaisant. En taxi, on arrondit souvent le montant. Repères indicatifs, pas des règles.",
     "tippingRate": "10 %"
   },

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "EG",
-  "version": "2026-10-20",
+  "version": "2026-12-27",
   "languageCode": "ar",
   "currency": {
     "code": "EGP",
@@ -25,7 +25,7 @@
     "tippingRate": "5-10 %",
     "isEuMember": false,
     "taxFreeInfo": "Un dispositif officiel de détaxe existe (achats d'au moins 1 500 EGP TTC, via factures électroniques et l'application Tax Refund de l'autorité fiscale égyptienne), mais son fonctionnement effectif en boutique n'a pas pu être confirmé : renseigne-toi auprès du commerçant avant d'acheter.",
-    "customsInfo": "Au retour en France : franchise de 430 € par avion/bateau, 300 € par voie terrestre (voyageurs de 15 ans et plus). Alcool : 4L de vin + 16L de bière + 1L d'alcool fort (ou 2L à 22° ou moins). Tabac : 200 cigarettes ou équivalent proportionnel."
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins."
   },
   "phrases": [
     {

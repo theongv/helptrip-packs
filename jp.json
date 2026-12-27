@@ -1,7 +1,7 @@
 {
   "format": 1,
   "countryCode": "JP",
-  "version": "2026-10-05.2",
+  "version": "2026-12-27",
   "languageCode": "ja-JP",
   "currency": {
     "code": "JPY",
@@ -21,8 +21,8 @@
     "embassyPhone": "+81 3 5798 6000",
     "tippingRate": "0 %",
     "tippingInfo": "Pas d'usage, même au restaurant ou en taxi. Il peut gêner.",
-    "taxFreeInfo": "Dès 5 000 ¥ HT par magasin · passeport obligatoire",
-    "customsInfo": "Franchise 430 € (avion) · 200 cigarettes · 1 L d'alcool fort + 4 L de vin",
+    "taxFreeInfo": "Depuis le 1er novembre 2026, tu paies la taxe en magasin, puis tu te la fais rembourser en quittant le Japon. Achats d'au moins 5 000 ¥ hors taxe, par magasin et par jour, à sortir du pays dans les 90 jours. Avant l'enregistrement des bagages, présente ton passeport à une borne de détaxe de l'aéroport ou du port, avec tes tickets et tes achats : la douane peut les contrôler. Exclus : ce que tu as consommé au Japon.",
+    "customsInfo": "Retour en France depuis un pays hors UE. Achats : jusqu'à 430 € par avion ou bateau, 300 € par un autre moyen, à partir de 15 ans ; 150 € avant 15 ans. Tabac, à partir de 17 ans : 200 cigarettes ou 100 cigarillos ou 50 cigares ou 250 g de tabac à fumer (non cumulables). Alcool, à partir de 17 ans : 4 L de vin tranquille, 16 L de bière, et 1 L de boissons de plus de 22° ou 2 L de 22° ou moins.",
     "embassyEmergencyPhone": "+81 80 9539 3970",
     "embassyNote": "Astreinte en dehors des heures d'ouverture, uniquement pour une urgence grave (accident, décès, enlèvement, agression, arrestation)."
   },
